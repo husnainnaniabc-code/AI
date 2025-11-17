@@ -1,0 +1,12 @@
+import os
+
+# eBay credentials (Railway env variables)
+CLIENT_ID = os.getenv('CLIENT_ID')
+CLIENT_SECRET = os.getenv('CLIENT_SECRET')
+REFRESH_TOKEN = os.getenv('REFRESH_TOKEN')
+
+TOKEN_FILE = os.getenv('TOKEN_FILE', 'ebay_token.json')
+OAUTH_URL = 'https://api.ebay.com/identity/v1/oauth2/token'
+BUY_BROWSE_URL = 'https://api.ebay.com/buy/browse/v1/item_summary/search'
+
+PORT = int(os.getenv('PORT', 8501))
